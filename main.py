@@ -26,9 +26,12 @@ import os
 
 # Pass 2 (brief re-read, criterion 4): "guilty face" names the payoff so it
 # lands on first read; "lit by" is tighter than "lit up by".
+# Pass 3 (review): a locked door keeps the fridge bulb off, and a smart fridge
+# is not clearly a robot; the robot is now literal and acting on its own, and
+# the light comes from its camera flash.
 TEXT = (
-    "Our smart fridge now locks at 11 p.m., and if I try the door anyway "
-    "it texts my mum a photo of my guilty face, lit by the little light."
+    "Our kitchen robot now deadbolts the fridge at 11 p.m. \"for my health,\" "
+    "and if I so much as touch the handle it texts my mum a flash photo of my guilty face."
 )
 LIMIT = 240
 
