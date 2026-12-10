@@ -24,9 +24,11 @@ detail (the fridge light as a mugshot flash) that only this joke has.
 """
 import os
 
+# Pass 2 (brief re-read, criterion 4): "guilty face" names the payoff so it
+# lands on first read; "lit by" is tighter than "lit up by".
 TEXT = (
     "Our smart fridge now locks at 11 p.m., and if I try the door anyway "
-    "it texts my mum a photo of my face lit up by the little light."
+    "it texts my mum a photo of my guilty face, lit by the little light."
 )
 LIMIT = 240
 
